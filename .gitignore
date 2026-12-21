@@ -1,0 +1,8 @@
+# Keep Firebase service-account credentials out of version control.
+/config/firebase-service-account.json
+
+# The source archive includes the service-account credential above.
+/ZieSocial-SourceCode.zip
+
+# Built APK is too large for GitHub HTTP push timeout.
+/ZieSocial.apk
